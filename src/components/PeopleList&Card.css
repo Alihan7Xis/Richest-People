@@ -1,0 +1,62 @@
+/* Header */
+.header {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: rgb(34, 33, 33);
+}
+
+/* PeopleList */
+.grid {
+  display: flex;
+  flex-wrap: wrap;     
+  gap: 20px;           
+  padding: 1.5rem;
+  align-items: center;
+  justify-content: center; 
+}
+
+/* PersonCards */
+.person-card {
+  border-radius: 10px;     
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); 
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s; 
+  cursor: pointer;
+  width: 180px; 
+}
+
+.person-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); 
+}
+
+.person-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px; 
+  margin-bottom: 1rem;
+}
+
+.person-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.person-company {
+  font-size: 1rem;
+  color: #555555;
+  margin-bottom: 0.3rem;
+}
+
+.person-networth {
+  font-size: 1rem;
+  color: #333333;
+  font-weight: 600;
+}
